@@ -56,25 +56,3 @@ The implementation focuses on clarity, modular code structure, and reproducibili
 This behavior reflects real-world fraud detection challenges, where fraud cases are rare
 compared to genuine transactions.
 
----
-
-## Limitations
-- The dataset is highly imbalanced
-- Accuracy alone is not sufficient to evaluate fraud detection performance
-- Advanced feature engineering was not applied
-
----
-
-## Future Improvements
-- Use class balancing techniques
-- Try ensemble models such as Random Forest or Gradient Boosting
-- Introduce time-based and behavioral features
-- Evaluate performance using precision, recall, and F1-score
-
----
-
-## How to Run the Project
-1. Place all `.pkl` files inside the `data/` directory
-2. Install required dependencies:pip install pandas numpy matplotlib scikit-learn
-3. Run the script: python fraud_detection.py
-The script will load the dataset, train the model, and display the evaluation results.
